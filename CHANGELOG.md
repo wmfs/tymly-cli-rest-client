@@ -1,3 +1,5 @@
+# [1.23.0](https://github.com/wmfs/tymly-cli-rest-client/compare/v1.22.0...v1.23.0) (2026-12-10)
+
 # [1.22.0](https://github.com/wmfs/tymly-cli-rest-client/compare/v1.21.0...v1.22.0) (2026-11-26)
 
 
